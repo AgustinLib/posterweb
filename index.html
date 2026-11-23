@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MURO — Posters de autor</title>
+  <meta name="description" content="Posters de autor impresos en papel de 250 g y enmarcados a mano.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- NAVEGACIÓN -->
+  <header class="nav" id="nav">
+    <a href="#" class="brand" aria-label="MURO, inicio">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-name">MURO</span>
+    </a>
+    <nav class="nav-links" aria-label="Principal">
+      <a href="#catalogo">Catálogo</a>
+      <a href="#catalogo" data-jump="Naturaleza">Colecciones</a>
+      <a href="#calidad">Marcos</a>
+      <a href="#calidad">Nosotros</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" aria-label="Buscar">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+      </button>
+      <button class="icon-btn cart-btn" aria-label="Carrito">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 8h14l-1.2 12H6.2L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobileMenu">Menú</button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" hidden>
+    <a href="#catalogo">Catálogo</a>
+    <a href="#catalogo">Colecciones</a>
+    <a href="#calidad">Marcos</a>
+    <a href="#calidad">Nosotros</a>
+  </div>
+
+  <main>
+    <!-- HERO: HABITACIÓN CON POSTERS -->
+    <section class="hero" id="hero">
+      <div class="stage" id="stage" aria-hidden="true">
+        <div class="scene" id="scene">
+          <div class="room" id="room">
+            <div class="wall back" id="wallBack"></div>
+            <div class="wall left" id="wallLeft"></div>
+            <div class="wall right" id="wallRight"></div>
+            <div class="floor"><div class="rug"></div></div>
+            <div class="ceiling"></div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-shade" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <p class="eyebrow">Colección Invierno 2026</p>
+        <h1>Arte que habita<br>tus paredes.</h1>
+        <div class="hero-ctas">
+          <a href="#catalogo" class="btn btn-dark">Ver catálogo</a>
+          <a href="#calidad" class="btn btn-outline">Cómo lo hacemos</a>
+        </div>
+      </div>
+
+      <a href="#catalogo" class="scroll-hint" aria-label="Bajar al catálogo">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+      </a>
+    </section>
+
+    <!-- CATÁLOGO -->
+    <section class="catalog" id="catalogo">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Catálogo</p>
+          <h2>Nuestros posters</h2>
+        </div>
+        <p class="lead">Ediciones limitadas de artistas independientes. Impresión giclée sobre papel mate de 250 g, disponible con o sin marco.</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="filters" role="tablist" aria-label="Filtrar por categoría" id="filters"></div>
+        <div class="toolbar-right">
+          <span class="result-count" id="resultCount"></span>
+          <label class="sort">
+            <span class="visually-hidden">Ordenar</span>
+            <select id="sortSelect">
+              <option value="featured">Destacados</option>
+              <option value="price-asc">Precio: menor a mayor</option>
+              <option value="price-desc">Precio: mayor a menor</option>
+              <option value="name">Nombre A–Z</option>
+            </select>
+          </label>
+        </div>
+      </div>
+
+      <div class="grid" id="grid"></div>
+    </section>
+
+    <!-- CALIDAD / ESPECIFICACIONES -->
+    <section class="specs" id="calidad">
+      <div class="specs-inner">
+        <p class="eyebrow light">Hecho con calma</p>
+        <h2>Impreso en Valencia.<br>Enmarcado a mano.</h2>
+        <div class="spec-row">
+          <div class="spec">
+            <span class="spec-num">250<small> g/m²</small></span>
+            <span class="spec-label">Papel mate de algodón</span>
+          </div>
+          <div class="spec">
+            <span class="spec-num">12<small> tintas</small></span>
+            <span class="spec-label">Impresión giclée pigmentada</span>
+          </div>
+          <div class="spec">
+            <span class="spec-num">100<small> años</small></span>
+            <span class="spec-label">Resistencia del color</span>
+          </div>
+          <div class="spec">
+            <span class="spec-num">48<small> h</small></span>
+            <span class="spec-label">Envío a toda la península</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter">
+      <div>
+        <h2>Nuevas ediciones, primero para ti.</h2>
+        <p class="lead">Un correo al mes. Sin ruido.</p>
+      </div>
+      <form class="news-form" id="newsForm">
+        <label class="visually-hidden" for="email">Correo electrónico</label>
+        <input id="email" type="email" placeholder="Tu correo electrónico" required>
+        <button class="btn btn-dark" type="submit">Suscribirme</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-top">
+      <a href="#" class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">MURO</span>
+      </a>
+      <div class="footer-cols">
+        <div><h3>Tienda</h3><a href="#catalogo">Catálogo</a><a href="#catalogo">Novedades</a><a href="#calidad">Marcos</a></div>
+        <div><h3>Ayuda</h3><a href="#">Envíos</a><a href="#">Devoluciones</a><a href="#">Contacto</a></div>
+        <div><h3>Estudio</h3><a href="#">Artistas</a><a href="#">Nosotros</a><a href="#">Prensa</a></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 MURO Posters</span>
+      <span>Privacidad · Cookies · Aviso legal</span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
